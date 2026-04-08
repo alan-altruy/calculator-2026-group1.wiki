@@ -85,7 +85,7 @@ We can access the GUI with a browser through this link :
 http://localhost:8080
 ```
 
-## Automatic Deployment
+# Automatic Deployment
 
 The project is automatically deployed each time a new release is created on GitHub. A GitHub Actions workflow builds the application, generates the JAR file, and uploads it to the AlwaysData server. This ensures that the online version is updated automatically without manual intervention.
 
