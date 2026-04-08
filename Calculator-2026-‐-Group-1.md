@@ -11,7 +11,7 @@ Our application contains :
 - Functions (logarithm and trigonometric)
 - Constant values (pi, e, i and phi)
 
-As I said, we can choose the domain where we want to compute : integer, real, rational and complex. Furthermore, integer division can be applied with the button "//" or a simple division in the integer domain. The precision for float numbers is 10^-8.
+As I said, we can choose the domain where we want to compute : integer, real, rational and complex. Furthermore, integer division can be applied with the button "//" or a simple division in the integer domain. The precision for float numbers is 10^-10.
 
 If the input is invalid, a message appears on the screen. Division by zero is also handled with an error message.
 
