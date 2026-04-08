@@ -2,7 +2,9 @@
 
 Our project is a calculator web app. It is capable of performing the four basic operations, exponential and trigonometric operations. It is possible to choose the domain in which we would like to perform our calculations. A reminder and an error message are there to accompany the user. The application can be used without a keyboard.
 
-This project works with Java25, Spring Boot, VueJS and maven.
+The project is hosted on AlwaysData and available at [Calculator](https://alan-altruy.alwaysdata.net/).
+
+This project works with Java 25, Spring Boot, VueJS and Maven.
 
 # Features of calculation
 Our application contains :
@@ -65,8 +67,9 @@ Buttons and input field come from uiverse.io.
 The interface contains :
 - Several buttons for numbers, operations, and functions
 - Four buttons for the different domains
-- A text to help the user
+- A help text accessible via the **Help** button in the top-left corner; it closes automatically when clicking outside the help window.
 - Some dynamic messages
+- When an error occurs, an overlay appears for 2 seconds displaying the error message; it can also be dismissed by clicking anywhere on the screen.
 
 The pink button indicates the current domain.
 
@@ -81,6 +84,10 @@ We can access the GUI with a browser through this link :
 ```text
 http://localhost:8080
 ```
+
+## Automatic Deployment
+
+The project is automatically deployed each time a new release is created on GitHub. A GitHub Actions workflow builds the application, generates the JAR file, and uploads it to the AlwaysData server. This ensures that the online version is updated automatically without manual intervention.
 
 # Team
 - Altruy Alan [200161]
