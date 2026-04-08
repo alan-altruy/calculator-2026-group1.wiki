@@ -1,16 +1,86 @@
 # Overview
 
-Our project is a calculator web app. It is capable of performing the four basic operations, exponential and trigonometric operations. It is possible to choose the domain in which we would like to perform our calculations. A reminder and an error message are there to accompany the user.
+Our project is a calculator web app. It is capable of performing the four basic operations, exponential and trigonometric operations. It is possible to choose the domain in which we would like to perform our calculations. A reminder and an error message are there to accompany the user. The application can be used without a keyboard.
+
+This project works with Java25, Spring Boot, VueJS and maven.
 
 # Features of calculation
 Our application contains :
 - Basic operations (plus, minus, times and division)
-- Advenced operations (modulo , power, absolute value, ...)
+- Advanced operations (modulo , power, absolute value, ...)
 - Functions (logarithm and trigonometric)
-- Constants value (pi, e, i and phi)
+- Constant values (pi, e, i and phi)
 
-As I said, we can choose the domain where we want to compute : integer, real, rational and complex. The entire division can be apply with the button *//* or a simple division in the integer domain.
+As I said, we can choose the domain where we want to compute : integer, real, rational and complex. Furthermore, integer division can be applied with the button "//" or a simple division in the integer domain. The precision for float numbers is 10^-8.
 
-# Project Structure
+If the input is invalid, a message appears on the screen. Division by zero is also handled with an error message.
 
-# Documentation
+# Notation of the expression
+
+Our calculator can understand : 
+- infix _(15+8)*9-100_
+- prefix _-(*(+(15 8) 9)100)_
+- postfix _(((15 8)+ 9)* 100)-_
+
+# Architecture
+The tools used are **Spring Boot** for the backend and **VueJS** for the frontend.
+
+`src/main/java/calculator` ~ Calculator's logical part
+
+`src/main/java/calculator/rest` ~ REST API
+
+`src/main/java/calculator/value` ~ Managing the domain
+
+`src/main/java/calculator/operation` ~ Managing the operators and functions
+
+`src/main/resources/static` ~ Frontend (HTML, css, JavaScript, ...)
+
+`src/test/java/calculator` ~ Unit tests
+
+# API
+
+## Endpoint evaluation
+`POST /api/v1/evaluate`
+### Request
+```JSON
+"(2 +(-(4 10) 1 20) 0)"
+```
+### Response
+```JSON
+{ result: "0" }
+```
+
+## Endpoint domain
+`POST /api/v1/switchDomain`
+### Response
+```JSON
+{ value: "INTEGER" }
+```
+
+# GUI
+Buttons and input field come from uiverse.io.
+
+The interface contains :
+- Several buttons for numbers, operations, and functions
+- Four buttons for the different domains
+- A text to help the user
+- Some dynamic messages
+
+The pink button indicates the current domain.
+
+# To run it
+### Backend
+Open a terminal, go to the folder where you have *src* and run the following command :
+```shell
+mvn spring-boot:run
+```
+### Frontend
+We can access the GUI with a browser through this link :
+```text
+http://localhost:8080
+```
+
+# Team
+- Altruy Alan [200161]
+- Florea Radu [265188]
+- Razanajao Aina [210447]
