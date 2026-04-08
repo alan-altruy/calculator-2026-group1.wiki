@@ -37,6 +37,8 @@ The tools used are **Spring Boot** for the backend and **VueJS** for the fronten
 
 `src/test/java/calculator` ~ Unit tests
 
+`src/main/antlr4/calculator` ~ Parser
+
 # API
 
 ## Endpoint evaluation
