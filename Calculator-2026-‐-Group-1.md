@@ -85,6 +85,10 @@ We can access the GUI with a browser through this link :
 http://localhost:8080
 ```
 
+# Known issues
+- Approximation : the calculator may have some precision issues regarding the decimals of a real.
+
+
 # Automatic Deployment
 
 The project is automatically deployed each time a new release is created on GitHub. A GitHub Actions workflow builds the application, generates the JAR file, and uploads it to the AlwaysData server. This ensures that the online version is updated automatically without manual intervention.
