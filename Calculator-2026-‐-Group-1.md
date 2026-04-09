@@ -85,8 +85,9 @@ We can access the GUI with a browser through this link :
 http://localhost:8080
 ```
 
-# Known issues
+# Known issues and Enhacement
 - Approximation : the calculator may have some precision issues regarding the decimals of a real.
+- Error message : all errors (division by zero, invalid value and invalid input) are aggregated into a single error message.
 
 
 # Automatic Deployment
@@ -94,6 +95,7 @@ http://localhost:8080
 The project is automatically deployed each time a new release is created on GitHub. A GitHub Actions workflow builds the application, generates the JAR file, and uploads it to the AlwaysData server. This ensures that the online version is updated automatically without manual intervention.
 
 # Use of AI
+Most of the unit tests were generated with AI, as during the practical work, in order to have a 100% coverage. AI was used as the basis for the interface (JavaScript and CSS) and to find some bugs (ideas from the location of them).
 
 # Team
 - Altruy Alan [200161]
