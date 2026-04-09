@@ -89,6 +89,8 @@ http://localhost:8080
 
 The project is automatically deployed each time a new release is created on GitHub. A GitHub Actions workflow builds the application, generates the JAR file, and uploads it to the AlwaysData server. This ensures that the online version is updated automatically without manual intervention.
 
+# Use of AI
+
 # Team
 - Altruy Alan [200161]
 - Florea Radu [265188]
