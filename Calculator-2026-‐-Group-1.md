@@ -95,7 +95,7 @@ http://localhost:8080
 The project is automatically deployed each time a new release is created on GitHub. A GitHub Actions workflow builds the application, generates the JAR file, and uploads it to the AlwaysData server. This ensures that the online version is updated automatically without manual intervention.
 
 # Use of AI
-Most of the unit tests were generated with AI, as during the practical work, in order to have a 100% coverage. AI was used as the basis for the interface (JavaScript and CSS) and to find some bugs (ideas from the location of them).
+Most of the unit tests were generated with AI, as during the practical work, in order to have a 100% coverage. AI was used as the basis for the interface (JavaScript and CSS) and to find some bugs (ideas from the location of them). I used AI to generate similar functions faster. For example, after writing sin, I generated cos and tan based on the same pattern.
 
 # Team
 - Altruy Alan [200161]
