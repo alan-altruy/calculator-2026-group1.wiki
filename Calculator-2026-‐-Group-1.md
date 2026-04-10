@@ -90,6 +90,12 @@ Set the seed for the random generator (used by `RandomGenerator`). `seed` is a s
 ### Description
 Set the current precision used for calculations (integer). No response body (void).
 
+# Reports and documentation
+
+- [JaCoCo Coverage Report](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/jacoco.zip)
+- [PMD Report](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/pmd.zip)
+- [Surefire Test Reports](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/surefire-reports.zip)
+- [API Documentation](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/apidocs.zip)
 
 # GUI
 Buttons and input field come from uiverse.io.
