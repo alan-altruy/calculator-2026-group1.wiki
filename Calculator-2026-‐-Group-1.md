@@ -56,10 +56,40 @@ The tools used are **Spring Boot** for the backend and **VueJS** for the fronten
 
 ## Endpoint domain
 `POST /api/v1/switchDomain`
-### Response
+### Request
 ```JSON
-{ value: "INTEGER" }
+{ "domain": "INTEGER" }
 ```
+### Description
+Change the current calculation domain. Accepted values: `INTEGER`, `REAL`, `RATIONAL`, `COMPLEX`. No response body (void).
+
+## Endpoint trigonometric mode
+`POST /api/v1/switchTrigonometric`
+### Request
+```JSON
+{ "trigono": "RAD" }
+```
+### Description
+Change the angle mode used for trigonometric functions. Accepted values: `RAD` (radians) or `DEG` (degrees). No response body (void).
+
+## Endpoint seed
+`POST /api/v1/setSeed`
+### Request
+```JSON
+{ "seed": "12345" }
+```
+### Description
+Set the seed for the random generator (used by `RandomGenerator`). `seed` is a string representing a long integer. No response body (void).
+
+## Endpoint accuracy
+`POST /api/v1/setAccuracy`
+### Request
+```JSON
+{ "accuracy": "10" }
+```
+### Description
+Set the current precision used for calculations (integer). No response body (void).
+
 
 # GUI
 Buttons and input field come from uiverse.io.
