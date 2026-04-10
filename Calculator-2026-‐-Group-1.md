@@ -92,10 +92,10 @@ Set the current precision used for calculations (integer). No response body (voi
 
 # Reports and documentation
 
-- [JaCoCo Coverage Report](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/jacoco.zip)
-- [PMD Report](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/pmd.zip)
-- [Surefire Test Reports](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/surefire-reports.zip)
-- [API Documentation](https://github.com/alan-altruy/calculator-2026-/releases/download/v0.6/apidocs.zip)
+- [JaCoCo Coverage Report](https://github.com/alan-altruy/calculator-2026-group1/releases/download/v0.6/jacoco.zip)
+- [PMD Report](https://github.com/alan-altruy/calculator-2026-group1/releases/download/v0.6/pmd.zip)
+- [Surefire Test Reports](https://github.com/alan-altruy/calculator-2026-group1/releases/download/v0.6/surefire-reports.zip)
+- [API Documentation](https://github.com/alan-altruy/calculator-2026-group1/releases/download/v0.6/apidocs.zip)
 
 # GUI
 Buttons and input field come from uiverse.io.
