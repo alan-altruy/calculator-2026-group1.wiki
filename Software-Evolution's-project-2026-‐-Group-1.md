@@ -127,7 +127,7 @@ http://localhost:8080
 - Constant number: if you are in integer mode and you use a constant number, the result will be a real number.
 
 # Examples
-[Here is a page containing some expressions]()
+[Here is a page containing some expressions](https://github.com/alan-altruy/calculator-2026-group1/wiki/Example-of-expression)
 
 # Automatic Deployment
 
