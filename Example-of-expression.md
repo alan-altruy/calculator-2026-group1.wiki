@@ -16,9 +16,11 @@ By the way, the second and third expression are similar with to them without tim
 - 4784/11 in rational mode
 
 # Use of some functions
-To use them, you should pass to real mode (*Please click on the button "REAL"*). This some prefix expressions equals to zero:
-- (789 |-789|)+
+This some prefix expressions equals to zero:
+- (789 |-789|)-
 - (9mod2 (120032 0)**)-
+
+To compute them, you must pass to real mode. **Please click on the button "REAL".** 
 - (12.3e3 ln(1))*
 - (((5! log(1e120))- (2 3 55 6)mod3)+ (cos(pi) 5)*)+
 
