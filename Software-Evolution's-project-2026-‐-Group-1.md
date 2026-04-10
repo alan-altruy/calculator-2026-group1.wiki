@@ -121,6 +121,11 @@ You can access the GUI with a browser through this link:
 http://localhost:8080
 ```
 
+You can run it on the terminal.
+```shell
+mvn exec:java
+```
+
 # Known issues and enhancements
 - Approximation: the calculator may have some precision issues regarding the decimals of a real.
 - Error message: all errors (division by zero, invalid value and invalid inputs) are aggregated into a single error message.
