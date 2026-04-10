@@ -109,7 +109,7 @@ The interface contains:
 
 The pink button indicates the current domain.
 
-# To run it
+# To run it locally
 ### Backend
 Open a terminal, go to the folder where you have *src* and run the following command:
 ```shell
@@ -121,7 +121,7 @@ You can access the GUI with a browser through this link:
 http://localhost:8080
 ```
 
-# Known issues and Enhancements
+# Known issues and enhancements
 - Approximation: the calculator may have some precision issues regarding the decimals of a real.
 - Error message: all errors (division by zero, invalid value and invalid inputs) are aggregated into a single error message.
 - Constant number: if you are in integer mode and you use a constant number, the result will be a real number.
