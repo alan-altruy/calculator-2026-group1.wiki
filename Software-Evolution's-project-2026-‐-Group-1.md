@@ -125,6 +125,7 @@ http://localhost:8080
 - Approximation: the calculator may have some precision issues regarding the decimals of a real.
 - Error message: all errors (division by zero, invalid value and invalid inputs) are aggregated into a single error message.
 - Constant number: if you are in integer mode and you use a constant number, the result will be a real number.
+- Integer with java: big numbers are not supported. For example, the result of _20!_ in integer mode is a negative number.
 
 # Examples
 [Here is a page containing some expressions](https://github.com/alan-altruy/calculator-2026-group1/wiki/Example-of-expression)
