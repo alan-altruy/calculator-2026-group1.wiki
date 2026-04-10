@@ -23,7 +23,8 @@ To use them, you should pass to real mode (*Please click on the button "REAL"*).
 - (((5! log(1e120))- (2 3 55 6)mod3)+ (cos(pi) 5)*)+
 
 # Approximation
-According to Java25, the approximation of constant number does not match the expression. For example, _(1+5**(1/2))/2-phi_  or _sin(pi)_.
+According to Java25, the approximation of constant number does not match the expression.
+For example, _(1+5**(1/2))/2-phi_  or _sin(pi)_.
 
 # Random number
 Following the user's seed and the domain mode, the behaviour of the random generator changes:
